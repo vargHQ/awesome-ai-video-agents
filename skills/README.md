@@ -1,10 +1,10 @@
-# 934 AI video skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw
+# 935 AI video skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw
 
 Every card has its install command per agent, its source, license and an example. Click a shelf.
 
 | Shelf | Cards | What it holds |
 |---|---:|---|
-| [Workflows](#workflow) | 201 | End-to-end pipelines: brief in, finished video out. |
+| [Workflows](#workflow) | 202 | End-to-end pipelines: brief in, finished video out. |
 | [Prompts](#prompt) | 86 | Prompt packs for video and image models: camera moves, shot sizes, lighting, characters, hooks. |
 | [Effects](#effect) | 249 | Transitions, captions, titles, device mockups, shaders and every named edit, with the code that makes it. |
 | [Styles](#style) | 25 | Looks, LUTs, fonts and art directions a model or a render can follow. |
@@ -129,6 +129,7 @@ End-to-end pipelines: brief in, finished video out. On varg how to: <https://var
 | [Direct an AI Film From Screenplay to Previs and Final Cut](workflow/open-film-skills-screenplay-to-cut.md) | Open Film Skills: 21 agent modules for screenplay, cast, sets, props, genre looks, storyboard prompts, 3D previs and production. | 62656456 | Codex |
 | [Direct Seedance 2.0 Shots Like a Film Director](workflow/seedance-2-directing-os.md) | Idea to a directed Seedance 2.0 prompt: shot tables, camera, lighting and style sub-skills, reference binding, clip continuation. | Emily2040 | Claude Code, Codex |
 | [fal Recipes](workflow/fal-recipes.md) | Follow proven multi-step fal pipelines for commercials, product shots, characters, lip-sync and try-on. | fal | Claude Code, Codex, Cursor, Gemini CLI |
+| [HappyWan skills for Claude Code and AI agents](workflow/happy-wan.md) | 45 seconds of video with sound in one take, 50 references, edits: Alibaba's HappyWan on varg, measured. | varg | Claude Code, Codex, Cursor, Gemini CLI |
 | [Keep One Character Consistent Across Seedance 2.5 Action Shots](workflow/crow-line-seedance-action-film.md) | Two Claude Code skills from the CROW LINE action film: Seedance 2.5 reference-to-video shot prompts and a three-panel character sheet. | nigo-studio | Claude Code |
 | [Make AI Short Films From Storyboard Stills to a HyperFrames Edit](workflow/ai-film-studio-storyboard-to-hyperframes.md) | Claude Code skill with scripts for reference analysis, GPT Image stills, Omni/Seedance/LTX/FLUX video, ElevenLabs audio and assembly. | realaman90 | Claude Code, Codex |
 | [Previz to Seedance](workflow/varg-previz.md) | Plan multi-shot AI video before paying: story, anchor sheets, a three.js grey-box previz, then a Seedance v2v pack. | varg | Claude Code, Codex, Cursor, OpenClaw, Gemini CLI |

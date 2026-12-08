@@ -1,6 +1,6 @@
 {
  "site": "https://varg.ai/how-to",
- "generatedAt": "2026-12-06T11:41:15.471Z",
+ "generatedAt": "2026-12-08T05:04:15.419Z",
  "search": {
   "markdown": "https://varg.ai/how-to/api/search?q={query}",
   "json": "https://varg.ai/how-to/api/search.json?q={query}"
@@ -4378,6 +4378,41 @@
    "url": "https://varg.ai/how-to/skills/flux-3-1-image",
    "md": "https://varg.ai/how-to/skills/flux-3-1-image.md",
    "example": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_0ca2b22ffab8.mp4"
+  },
+  {
+   "slug": "happy-wan",
+   "name": "HappyWan skills for Claude Code and AI agents",
+   "type": "skill",
+   "status": "live",
+   "shelf": "workflow",
+   "category": "cinematic",
+   "tags": [
+    "happywan",
+    "happy-wan",
+    "happywan-prime",
+    "45-second-video",
+    "multi-reference",
+    "alibaba"
+   ],
+   "summary": "45 seconds of video with sound in one take, 50 references, edits: Alibaba's HappyWan on varg, measured.",
+   "publisher": "varg",
+   "source": "https://github.com/vargHQ/skills/blob/main/happy-wan/SKILL.md",
+   "license": "MIT",
+   "install": {
+    "claude-code": "claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg",
+    "codex": "npx skills add vargHQ/skills --skill happy-wan -a codex -y",
+    "cursor": "npx skills add vargHQ/skills --skill happy-wan -a cursor -y",
+    "gemini-cli": "npx skills add vargHQ/skills --skill happy-wan -a gemini-cli -y"
+   },
+   "agents": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli"
+   ],
+   "url": "https://varg.ai/how-to/skills/happy-wan",
+   "md": "https://varg.ai/how-to/skills/happy-wan.md",
+   "example": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_bce83bae2115.mp4"
   },
   {
    "slug": "hyperframes-figma",
