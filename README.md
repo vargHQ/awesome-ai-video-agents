@@ -39,6 +39,8 @@ The agent searches this catalog, puts 2–4 choices in front of you with example
 
 ## Examples: what agents make with these skills
 
+- [PoseLoop](https://poseloop.app/trends) - Browser-based short-form AI video studio turning reference photos into vertical 9:16 trend clips with synced audio.
+
 Every clip below was made by an agent with a skill from this list. Click a frame to watch.
 
 | | | |
